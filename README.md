@@ -1,2 +1,2 @@
-# Apex-samert-reply
+# Apex-samart-reply
 AI  powered Android message assistant 
